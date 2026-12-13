@@ -1,6 +1,6 @@
 **超简单、高智能的挖矿软件！紧跟最新行情**
 
-![image](https://github.com/Mini-Digger/XXminer/blob/main/newui.jpg)
+![image](https://github.com/Mini-Digger/XXminer/blob/main/xxminer.png)
 
 特点：
 
