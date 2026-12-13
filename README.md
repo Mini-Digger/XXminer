@@ -2,7 +2,7 @@
 
 ![image](https://github.com/Mini-Digger/XXminer/blob/main/xxminer.png)
 
-网页群控：
+网页群控
 
 ![image](https://github.com/Mini-Digger/XXminer/blob/main/qk.png)
 
