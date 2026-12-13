@@ -2,6 +2,8 @@
 
 ![image](https://github.com/Mini-Digger/XXminer/blob/main/xxminer.png)
 
+![image](https://github.com/Mini-Digger/XXminer/blob/main/qk.png)
+
 特点：
 
 1、填钱包即开挖    
