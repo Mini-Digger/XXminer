@@ -4,7 +4,7 @@
 
 网页群控
 
-![image](https://github.com/Mini-Digger/XXminer/blob/main/qk.png)
+![image](https://github.com/Mini-Digger/XXminer/blob/main/newui.jpg)
 
 特点：
 
