@@ -22,5 +22,7 @@
 
 7、超低开发费用：0.7%，明人不做暗抽   
 
+8、Linux版一键下载运行
+
 电报群
 https://t.me/+iudWyPHQDVkxMDJl
